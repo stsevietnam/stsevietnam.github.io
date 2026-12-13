@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STSE Việt Nam – Pin lưu trữ LiFePO4</title>
+<link rel="artifact-thumbnail" href="img/thumb.jpg">
+<meta name="claude:search" content="Landing page bán pin lưu trữ LiFePO4 cho điện mặt trời của STSE Việt Nam, gồm dòng STSE tự sản xuất và dòng HINERGY nhập khẩu. Người xem chọn tình huống của nhà mình, tính dung lượng pin cần dùng, xem thông số từng mẫu theo tab hãng và mẫu, rồi gửi yêu cầu báo giá; người quản lý có chế độ đổi ảnh ngay trên trang. Tông nâu đỏ theo logo, nhấn cam, ảnh sản phẩm thật. Còn gọi là trang giới thiệu sản phẩm, trang bán hàng pin solar.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17100d);--soft:light-dark(#f5f0ec,#221714);--ink:light-dark(#24140f,#f3e9e3);--mute:light-dark(#6d5a52,#bba79e);--line:light-dark(#e6dbd4,#3a2a24);--brown:#5a2417;--brown2:#7c3021;--deep:#2b120c;--or:#e8771e;--or2:light-dark(#c25e0d,#f59a4f);--card:light-dark(#fff,#1e1410)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.12;margin:0 0 .5em;font-weight:800;letter-spacing:-.01em}h2{font-size:clamp(28px,4.2vw,44px)}h3{font-size:20px;font-weight:700}
+p{margin:0 0 1em}a{color:inherit}img{max-width:100%;display:block}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}section{padding:96px 0}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}.js .rv.in{opacity:1;transform:none}
+.ch{color:var(--or2);font-weight:700;font-size:15px;margin-bottom:10px}.lead{font-size:18px;color:var(--mute);max-width:680px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:0;font:600 16px "Be Vietnam Pro",sans-serif;text-decoration:none;cursor:pointer;background:var(--or);color:#1d0d05}.btn.o{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.scroll{overflow-x:auto}html{scroll-behavior:smooth;scroll-padding-top:20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:40;transition:background-color .35s,box-shadow .35s,transform .4s cubic-bezier(.2,.7,.2,1);color:#fbeee6}
+.nav.solid{background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line);color:var(--ink)}
+.nav.hide{transform:translateY(-105%)}
+.nav .w{display:flex;align-items:center;gap:28px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:18px;flex:none;color:inherit}
+.brand i{width:42px;height:42px;border-radius:11px;background:#fff url(img/logo.png) center/62% no-repeat}
+.brand small{display:block;font-weight:500;font-size:12px;opacity:.75}
+.links{display:flex;gap:clamp(14px,2vw,30px);margin-left:auto;white-space:nowrap}
+.links a{position:relative;text-decoration:none;padding:6px 0;font-size:15.5px;color:inherit}
+.links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--or);transition:right .35s cubic-bezier(.2,.7,.2,1)}
+.links a:hover::after,.links a[aria-current=true]::after{right:0}
+.links a[aria-current=true]{font-weight:600}
+.call{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;background:var(--or);color:#1d0d05;text-decoration:none;font-weight:700;font-size:15.5px;border-radius:4px;transition:background-color .3s}
+.nav.solid .call{background:var(--brown);color:#fff}.call:hover{background:#c95f10;color:#fff}
+.prog{position:absolute;left:0;bottom:0;height:3px;background:var(--or);width:0}
+@media(max-width:600px){.call .num{display:none}}
+@media(max-width:1060px){.links{display:none}.nav .w{justify-content:space-between;height:62px}.call{min-height:40px;padding:0 14px;font-size:14px}}
+</style>
+<header class="nav" id="nav"><div class="w">
+  <a class="brand" href="#top"><i></i><span>STSE Việt Nam<small>Năng lượng xanh bền vững</small></span></a>
+  <nav class="links"><a href="#thau-hieu">Thấu hiểu</a><a href="#an-toan">An toàn</a><a href="#chon-pin">Chọn pin</a><a href="#thong-so">Sản Phẩm</a><a href="#dong-hanh">Đồng hành</a><a href="#lien-he">Liên hệ</a></nav>
+  <a class="call" href="tel:0914382112"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Gọi<span class="num">091 438 21 12</span></a>
+</div><i class="prog" id="prog"></i></header>
+
+<style>
+.hero{background:radial-gradient(120% 90% at 80% 20%,#7c3021 0%,#4a1b11 45%,#2b120c 100%);color:#fbeee6;padding:128px 0 0;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;right:-10%;top:-20%;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(255,164,92,.28),transparent);pointer-events:none}
+.hero .w{position:relative}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:end}
+.hero h1{font-size:clamp(34px,5.4vw,58px);line-height:1.05;margin-bottom:18px}
+.hero h1 b{color:#ffb070}
+.hero p{font-size:18px;color:#e9cfc3;max-width:560px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 40px}
+.hero .btn.o{color:#fbeee6}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.14);border-radius:14px;overflow:hidden;margin-bottom:56px}
+.facts div{background:#3a170f;padding:16px}.facts b{display:block;font-size:24px;color:#fff;line-height:1.1}.facts span{font-size:13px;color:#d9b8aa}
+.shot{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:0;align-items:end;padding-bottom:28px}
+.shot::after{content:"";position:absolute;left:5%;right:5%;bottom:20px;height:40px;background:radial-gradient(closest-side,rgba(0,0,0,.45),transparent);z-index:0}
+.shot figure{margin:0;position:relative;z-index:1}
+.shot img{width:100%;max-height:520px;object-fit:contain;object-position:bottom}
+.shot figcaption{position:absolute;z-index:2;font-size:13px;font-weight:600;background:#fff;color:#2b120c;padding:6px 12px;border-radius:999px}
+.tag1{left:8%;top:10%}.tag2{right:4%;top:30%}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.shot img{max-height:360px}}
+</style>
+<div class="hero" id="top"><div class="w">
+  <div>
+    <h1>Pin lưu trữ LiFePO4 <b>ghép đúng tải</b> cho từng ngôi nhà</h1>
+    <p>STSE Việt Nam cung cấp hai dòng pin cho hệ điện mặt trời và nguồn dự phòng: STSE do STS tự sản xuất, và HINERGY nhập khẩu. Dung lượng từ 7 đến 20 kWh, hệ 24 V và 51,2 V, giao hàng và thi công toàn quốc.</p>
+    <div class="cta"><a class="btn" href="#chon-pin">Tính dung lượng cho nhà tôi</a><a class="btn o" href="#lien-he">Nhận báo giá</a></div>
+    <div class="facts">
+      <div><b>6 mẫu</b><span>2 dòng STSE & HINERGY</span></div>
+      <div><b>7–20 kWh</b><span>mỗi khối, ghép song song</span></div>
+      <div><b>1 giờ</b><span>có phương án cấu hình</span></div>
+      <div><b>Toàn quốc</b><span>giao hàng, thi công</span></div>
+    </div>
+  </div>
+  <div class="shot">
+    <figure><img data-slot="hero-1" data-def="img/u-7986b881.webp" src="img/u-7986b881.webp" alt="Tủ pin STSE LiFePO4 51,2 V 20 kWh"></figure>
+    <figure><img data-slot="hero-2" data-def="img/u-b6935326.webp" src="img/u-b6935326.webp" alt="Pin HINERGY LiFePO4 51,2 V 20 kWh"></figure>
+    <figcaption class="tag1">STSE · 20 kWh</figcaption><figcaption class="tag2">HINERGY · 20 kWh</figcaption>
+  </div>
+</div></div>
+
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 24px}
+.tabs button{min-height:46px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--brown);border-color:var(--brown);color:#fff}
+.case{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0;border-radius:20px;overflow:hidden;background:var(--soft)}
+.case .tx{padding:36px}.case ul{padding-left:20px;margin:0 0 20px}.case li{margin-bottom:8px}
+.case .sug{background:var(--card);border-radius:14px;padding:16px 18px;margin-bottom:20px;border-left:4px solid var(--or)}
+.case .sug b{display:block}.case img{width:100%;height:100%;object-fit:contain;padding:24px;max-height:460px;min-height:320px}.case img.cv{object-fit:cover;padding:0;max-height:none}
+@media(max-width:820px){.case{grid-template-columns:1fr}.case .tx{padding:24px}}
+</style>
+<section id="thau-hieu"><div class="w">
+  <div class="ch">Chương I · Thấu hiểu</div>
+  <h2 class="rv">Mỗi nhà một nhu cầu, nên mỗi bộ pin một cấu hình</h2>
+  <p class="lead">STS tính dung lượng theo số điện mỗi ngày và các thiết bị bạn dùng buổi tối, có sẵn phương án để mở rộng sau này. Bạn thuộc trường hợp nào?</p>
+  <div class="rv tabs" role="tablist" id="caseTabs"></div>
+  <div id="casePanel"></div>
+</div></section>
+
+<style>
+#an-toan{background:var(--deep);color:#f6e7df}
+#an-toan .lead{color:#d6b9ac}#an-toan .ch{color:#ffa45c}
+.big{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:40px 0}
+.big div{border-top:2px solid #ffa45c;padding-top:14px}.big b{display:block;font-size:clamp(34px,4.6vw,52px);line-height:1;color:#fff;margin-bottom:8px}.big span{font-size:14px;color:#d6b9ac}
+.safe{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.safe div{background:rgba(255,255,255,.06);border-radius:16px;padding:22px}.safe h3{color:#fff}.safe p{margin:0;color:#e2cbc0}
+@media(max-width:760px){.big,.safe{grid-template-columns:repeat(2,minmax(0,1fr))}.safe{grid-template-columns:1fr}}
+</style>
+<section id="an-toan"><div class="w">
+  <div class="ch">Chương II · An toàn & chất lượng</div>
+  <h2 class="rv">Yên tâm đặt pin trong nhà</h2>
+  <p class="lead">Cả hai dòng đều dùng cell lithium sắt phốt phát (LiFePO4), loại cell bền nhiệt và ổn định nhất trong các loại pin lithium cho gia đình.</p>
+  <div class="rv big">
+    <div><b data-n="8000" data-s="+">8.000+</b><span>chu kỳ sạc xả (HINERGY, 90% DOD, 25 °C)</span></div>
+    <div><b>IP65</b><span>chống bụi, chống nước (HINERGY 392 Ah)</span></div>
+    <div><b data-n="15" data-s=" năm">15 năm</b><span>tuổi thọ thiết kế (HINERGY 324 Ah)</span></div>
+    <div><b data-n="15" data-s=" khối">15 khối</b><span>ghép song song tối đa (HINERGY 324 Ah)</span></div>
+  </div>
+  <div class="rv safe">
+    <div><h3>BMS tự bảo vệ</h3><p>Mạch quản lý pin theo dõi điện áp, dòng và nhiệt độ, tự ngắt khi quá nhiệt hoặc quá sạc. HINERGY 392 Ah có thêm cân bằng chủ động 3 A.</p></div>
+    <div><h3>Test từng bộ trước khi giao</h3><p>Mỗi bộ pin STSE được kiểm tra trước khi xuất kho và đã mang đi kiểm định, có giấy chứng nhận chất lượng.</p></div>
+    <div><h3>Tương thích biến tần</h3><p>Giao tiếp CAN / RS485, chạy được với hầu hết biến tần hybrid phổ biến tại Việt Nam, cho cả hệ hòa lưới, dự phòng và độc lập.</p></div>
+    <div><h3>Giấy tờ rõ ràng</h3><p>Đủ CO/CQ, xuất hóa đơn VAT. HINERGY 324 Ah đạt IEC 62619, UN38.3 và có MSDS.</p></div>
+  </div>
+</div></section>
+
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:32px}
+.box{background:var(--soft);border-radius:20px;padding:28px}
+.seg{display:inline-flex;background:var(--card);border-radius:999px;padding:4px;margin-bottom:20px;border:1px solid var(--line)}
+.seg button{min-height:40px;padding:0 16px;border:0;border-radius:999px;background:none;color:var(--ink);font:600 14px "Be Vietnam Pro",sans-serif;cursor:pointer}.seg button[aria-pressed=true]{background:var(--brown);color:#fff}
+.dev{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.dev small{display:block;color:var(--mute);font-size:13px}
+.step{display:flex;align-items:center;gap:4px}.step button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}.step output{width:26px;text-align:center;font-weight:700}
+.hr{display:flex;align-items:center;gap:4px;font-size:14px;color:var(--mute)}.hr input{width:70px}
+input,select,textarea{font:16px "Be Vietnam Pro",sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+label{font-weight:600;font-size:15px;display:block;margin:14px 0 6px}
+input[type=range]{padding:0;accent-color:var(--or);height:44px}
+.need{display:flex;align-items:baseline;gap:10px;margin:6px 0 4px}.need b{font-size:clamp(40px,6vw,60px);line-height:1;color:var(--brown2)}
+:root[data-theme=dark] .need b{color:#ffa45c}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .need b{color:#ffa45c}}
+.rec{display:grid;gap:12px;margin-top:18px}
+.rc{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:center;background:var(--card);border-radius:14px;padding:12px;border:1px solid var(--line)}
+.rc.top{border:2px solid var(--or)}.rc img,.rc .ph{width:72px;height:72px;border-radius:10px;object-fit:contain;background:var(--soft);padding:4px}
+.rc b{display:block}.rc small{color:var(--mute);font-size:13px}
+.bar{height:8px;border-radius:9px;background:var(--soft);margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--or)}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+@media(max-width:860px){.calc{grid-template-columns:1fr}}
+</style>
+<section id="chon-pin"><div class="w">
+  <div class="ch">Chương III · Chọn pin</div>
+  <h2 class="rv">Nhà bạn cần bao nhiêu kWh?</h2>
+  <p class="lead">Chọn các thiết bị bạn muốn chạy bằng pin vào buổi tối hoặc khi mất điện. Hoặc nhập số điện trên hóa đơn hằng tháng.</p>
+  <div class="rv calc">
+    <div class="box">
+      <div class="seg" role="group" aria-label="Cách tính"><button id="mDev" aria-pressed="true">Theo thiết bị</button><button id="mBill" aria-pressed="false">Theo hóa đơn</button></div>
+      <div id="devBox"></div>
+      <div id="billBox" hidden>
+        <label for="kwhM">Số điện mỗi tháng (kWh)</label><input id="kwhM" type="number" inputmode="numeric" min="30" max="5000" value="450">
+        <label for="pct">Phần điện muốn lấy từ pin: <span id="pctV">40%</span></label><input id="pct" type="range" min="10" max="100" step="5" value="40">
+        <p class="note">Gợi ý: nhà dùng điện mặt trời ban ngày thường lấy 30–50% từ pin vào buổi tối.</p>
+      </div>
+    </div>
+    <div class="box">
+      <div style="font-weight:600">Điện cần trữ mỗi đêm</div>
+      <div class="need"><b id="needV">0</b><span>kWh</span></div>
+      <div class="note" style="margin-top:0">Đã tính dư cho mức xả sâu 90% của pin LiFePO4: cần pin danh định khoảng <strong id="nomV"></strong> kWh.</div>
+      <div class="rec" id="rec"></div>
+      <p class="note">Kết quả chỉ để tham khảo. Kỹ thuật STS sẽ kiểm tra lại theo biến tần và tải thực tế của nhà bạn.</p>
+      <a class="btn" href="#lien-he" id="recCta" style="margin-top:8px">Gửi cấu hình này cho STS</a>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#thong-so{background:var(--soft)}
+.brands{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:32px 0 18px}
+.brands button{display:flex;align-items:center;gap:16px;text-align:left;padding:18px 20px;border-radius:18px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.brands b{display:block;font-size:22px;line-height:1.1}.brands small{color:var(--mute);font-size:14px}
+.brands .mk{flex:none;width:54px;height:54px;border-radius:14px;display:grid;place-items:center;font-weight:800;color:#fff;font-size:20px}
+.brands [data-b=HINERGY] .mk{background:#2f7a1f}.brands [data-b=STSE] .mk{background:#fff url(img/logo.png) center/64% no-repeat;box-shadow:0 0 0 1px var(--line)}
+.brands button[aria-selected=true]{border-color:var(--or);box-shadow:0 8px 24px rgba(90,36,23,.12)}
+.brands .cnt{margin-left:auto;font-size:13px;font-weight:700;background:var(--soft);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.mtabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px}
+.mtabs button{flex:none;min-height:52px;padding:6px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px/1.2 "Be Vietnam Pro",sans-serif;cursor:pointer;text-align:left}
+.mtabs button small{display:block;font-weight:500;color:var(--mute);font-size:12px}
+.mtabs button[aria-selected=true]{background:var(--brown);border-color:var(--brown);color:#fff}.mtabs button[aria-selected=true] small{color:#f0cfc2}
+.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;background:var(--card);border-radius:22px;padding:28px}
+.stage{position:relative;border-radius:18px;background:radial-gradient(90% 70% at 50% 35%,#fff 0%,#efe7e1 100%);overflow:hidden}
+:root[data-theme=dark] .stage{background:radial-gradient(90% 70% at 50% 35%,#3a2a24,#1e1410)}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.gal::-webkit-scrollbar{display:none}
+.gal>*{flex:0 0 100%;scroll-snap-align:start;height:min(520px,70vw);display:grid;place-items:center;padding:24px}
+.gal img{max-width:100%;max-height:100%;object-fit:contain}.gal img.cv{width:100%;height:100%;object-fit:cover;border-radius:12px}
+.arr{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(43,18,12,.75);color:#fff;font-size:22px;cursor:pointer}.arr.l{left:10px}.arr.r{right:10px}
+.thumbs{display:flex;gap:8px;margin-top:10px}.thumbs button{width:64px;height:64px;border-radius:12px;border:2px solid var(--line);background:var(--soft);padding:4px;cursor:pointer}.thumbs button[aria-current=true]{border-color:var(--or)}.thumbs img{width:100%;height:100%;object-fit:contain}
+.line{display:inline-block;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.l-stse{background:#f6dfd5;color:#6a2416}.l-hn{background:#dff1d8;color:#24561a}
+.prod h3{font-size:clamp(24px,3vw,30px);margin-bottom:6px}
+.kf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border-radius:14px;overflow:hidden;margin:18px 0}
+.kf div{background:var(--card);padding:12px 14px}.kf b{display:block;font-size:22px;line-height:1.1}.kf span{font-size:13px;color:var(--mute)}
+.itabs{display:flex;gap:4px;border-bottom:2px solid var(--line);margin-bottom:14px;overflow-x:auto}
+.itabs button{flex:none;min-height:44px;padding:0 14px;border:0;background:none;color:var(--mute);font:600 15px "Be Vietnam Pro",sans-serif;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px}
+.itabs button[aria-selected=true]{color:var(--ink);border-color:var(--or)}
+.ipanel ul{padding-left:20px;margin:0 0 16px}.ipanel li{margin-bottom:8px}
+.spec{width:100%;border-collapse:collapse;margin:0 0 16px;font-size:15px}.spec td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}.spec td:first-child{color:var(--mute);width:44%;padding-right:12px}
+.price{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;background:var(--soft);border-radius:14px;padding:14px 16px}
+.price b{font-size:18px}.price .acts{display:flex;flex-wrap:wrap;gap:8px}
+.cmp{margin-top:40px}.cmp table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-size:14px;min-width:820px}
+.cmp th,.cmp td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}.cmp th{background:var(--brown);color:#fff;font-weight:600}
+.cmp td:first-child{font-weight:600}
+.pending{color:var(--mute);font-style:italic}
+@media(max-width:820px){.prod{grid-template-columns:1fr;padding:16px}.brands{grid-template-columns:1fr}.brands .cnt{display:none}}
+</style>
+<section id="thong-so"><div class="w">
+  <div class="ch">Chương IV · Sản Phẩm</div>
+  <h2 class="rv">Chọn hãng, rồi chọn mẫu pin</h2>
+  <p class="lead"><strong>STSE</strong> do STS tự sản xuất, ghép được theo yêu cầu, giá cạnh tranh. <strong>HINERGY</strong> là pin nhập khẩu đóng tủ sẵn, bảo hành dài.</p>
+  <div class="rv brands" role="tablist" aria-label="Hãng pin" id="bTabs"></div>
+  <div class="mtabs" role="tablist" aria-label="Mẫu pin" id="mTabs"></div>
+  <div id="mPanel"></div>
+  <div class="cmp"><h3>So sánh nhanh</h3><div class="scroll"><table id="cmp"></table></div></div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:36px 0}
+.steps div{position:relative;padding:18px 16px;background:var(--soft);border-radius:16px}
+.steps b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--brown);color:#fff;margin-bottom:10px;font-size:15px}
+.steps h3{font-size:16px;margin-bottom:4px}.steps p{font-size:14px;color:var(--mute);margin:0}
+.war{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.war div{border-radius:16px;padding:24px;background:var(--brown);color:#fbe9e1}.war div:nth-child(2){background:#2f5a23}.war div:nth-child(3){background:var(--or);color:#2b1205}
+.war b{display:block;font-size:40px;line-height:1;margin-bottom:8px;color:#fff}.war div:nth-child(3) b{color:#2b1205}
+@media(max-width:980px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:620px){.steps,.war{grid-template-columns:1fr 1fr}.war div:nth-child(3){grid-column:1/-1}}
+</style>
+<section id="dong-hanh"><div class="w">
+  <div class="ch">Chương V · Đồng hành</div>
+  <h2 class="rv">Một đầu mối, từ tư vấn đến bảo hành</h2>
+  <p class="lead">Bạn chỉ làm việc với một người phụ trách suốt 6 bước, không phải tự đi tìm thợ hay tự ghép cấu hình.</p>
+  <div class="rv steps" id="steps"></div>
+  <div class="rv war">
+    <div><b>1 năm</b>Bảo hành pin STSE do STS tự sản xuất.</div>
+    <div><b>5 năm</b>Bảo hành pin HINERGY nhập khẩu. Dòng 392 Ah có tùy chọn 10 năm theo gói báo giá.</div>
+    <div><b>Tận nơi</b>Kỹ thuật đến công trình xử lý, hoặc hỗ trợ online khi bạn cần.</div>
+  </div>
+</div></section>
+
+<style>
+#lien-he{background:radial-gradient(100% 120% at 0% 0%,#7c3021 0%,#2b120c 70%);color:#fbeee6}
+#lien-he .ch{color:#ffa45c}#lien-he .lead{color:#e1c4b7}
+.ct{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;margin-top:28px}
+.info div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.info span{color:#d7b6a8;font-size:14px}.info a{color:#ffc796}
+.info .hot{font-size:28px;font-weight:800;color:#fff;text-decoration:none}
+form{background:var(--card);color:var(--ink);border-radius:20px;padding:26px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips label{margin:0;font-weight:500;font-size:14px;display:flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;cursor:pointer}
+.chips input{width:auto;accent-color:var(--or)}
+.err{color:#c0392b;font-size:13px;min-height:18px}
+form .btn{width:100%;margin-top:16px}
+.kept{display:flex;align-items:center;gap:12px;margin-top:10px;padding:10px;border-radius:14px;background:var(--soft);border:1px solid var(--or)}
+.kept img{width:56px;height:56px;object-fit:contain}.kept div{flex:1}.kept small{display:block;color:var(--or2);font-weight:700;font-size:12px}.kept b{display:block}.kept span{font-size:13px;color:var(--mute)}
+.kept button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.ok{text-align:center;padding:40px 10px}
+@media(max-width:820px){.ct{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+</style>
+<section id="lien-he"><div class="w">
+  <div class="ch">Liên hệ</div>
+  <h2 class="rv">Nhận phương án và báo giá trong 1 giờ</h2>
+  <p class="lead">Giá từng mẫu thay đổi theo cấu hình và số lượng. Để lại thông tin hoặc gọi hotline, STS sẽ gọi lại tư vấn.</p>
+  <div class="rv ct">
+    <div class="info">
+      <div><span>Hotline</span><span><a class="hot" href="tel:0914382112">091 438 21 12</a></span></div>
+      <div><span>Zalo</span><span><a href="https://zalo.me/0914382112">zalo.me/0914382112</a></span></div>
+      <div><span>Fanpage</span><span><a href="https://www.facebook.com/stsevietnam">STSE Việt Nam – Điện Mặt Trời</a></span></div>
+      <div><span>Website</span><span><a href="https://tongkholinhkien.com">tongkholinhkien.com</a></span></div>
+      <div><span>Công ty</span><span>Công ty TNHH Dịch vụ và Thương mại STS Việt Nam<br>MST 0109789375</span></div>
+      <div><span>Địa chỉ</span><span>Xứ Đồng Ga Đa, thôn Vĩnh Ninh, xã Đại Thanh, TP. Hà Nội</span></div>
+      <div><span>Phục vụ</span><span>Toàn quốc</span></div>
+    </div>
+    <form id="f" novalidate>
+      <div id="fBody">
+        <div class="two">
+          <div><label for="fn">Họ và tên *</label><input id="fn" autocomplete="name"><div class="err" id="eN"></div></div>
+          <div><label for="fp">Số điện thoại *</label><input id="fp" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx"><div class="err" id="eP"></div></div>
+        </div>
+        <label for="fa">Tỉnh / thành phố *</label><input id="fa" placeholder="Ví dụ: Hà Nội"><div class="err" id="eA"></div>
+        <label>Bạn là</label>
+        <div class="chips" id="who"></div>
+        <label for="fm">Mẫu pin quan tâm</label><select id="fm"></select>
+        <div class="kept" id="kept" hidden><img id="keptImg" alt=""><div><small>Bạn đã chọn</small><b id="keptName"></b><span id="keptSub"></span></div><button type="button" id="keptX" aria-label="Bỏ chọn mẫu">×</button></div>
+        <input type="text" name="website" id="fhp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <label for="fnote">Ghi chú</label><textarea id="fnote" rows="3" placeholder="Biến tần đang dùng, số điện mỗi tháng, thiết bị cần chạy..."></textarea>
+        <button class="btn" type="submit">Nhận báo giá</button>
+        <p class="note" id="fPrev">Bản xem trước: bấm gửi chỉ hiện lời cảm ơn, chưa gửi dữ liệu đi đâu.</p><div class="err" id="fErr" role="alert"></div>
+      </div>
+    </form>
+  </div>
+</div></section>
+
+<style>
+footer{background:#1c0b07;color:#c9aca0;font-size:14px;padding:32px 0}footer .w{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+.folio{display:none}
+@media(max-width:1060px){
+.folio{position:fixed;left:0;right:0;bottom:0;z-index:45;display:flex;align-items:center;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 95%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line);transition:transform .3s}
+.folio.cover{transform:translateY(105%)}
+.folio .cur{flex:1;min-height:44px;display:flex;align-items:center;gap:6px;border:0;background:none;color:var(--ink);font:600 15px "Be Vietnam Pro",sans-serif;text-align:left;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.folio .cur small{color:var(--or2);font-weight:700}
+.folio a{flex:none;min-height:42px;display:inline-flex;align-items:center;padding:0 14px;border-radius:4px;text-decoration:none;font-weight:700;font-size:14px}
+.folio .z{background:#0068ff;color:#fff}.folio .c{background:var(--brown);color:#fff}
+.idx{position:fixed;left:10px;right:10px;bottom:calc(68px + env(safe-area-inset-bottom));z-index:46;background:var(--card);border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.28);padding:8px;border:1px solid var(--line)}
+.idx a{display:flex;gap:12px;align-items:center;min-height:48px;padding:0 12px;border-radius:10px;text-decoration:none}.idx a[aria-current=true]{background:var(--soft);font-weight:700}
+.idx small{width:30px;color:var(--or2);font-weight:700}
+footer{padding-bottom:96px}}
+</style>
+<footer><div class="w"><span><b style="color:#f3e2d9">CÔNG TY TNHH DỊCH VỤ VÀ THƯƠNG MẠI STS VIỆT NAM</b><br>Mã số thuế: 0109789375<br>Xứ Đồng Ga Đa, thôn Vĩnh Ninh, xã Đại Thanh, TP. Hà Nội, Việt Nam</span><span>Hotline 091 438 21 12<br>© 2026 STS Việt Nam</span></div></footer>
+<div class="folio cover" id="folio"><button class="cur" id="curBtn" aria-expanded="false" aria-controls="idx"><small id="curNo">I</small><span id="curName">Thấu hiểu</span><span aria-hidden="true">▴</span></button><a class="z" href="https://zalo.me/0914382112">Zalo</a><a class="c" href="tel:0914382112">Gọi ngay</a></div>
+<nav class="idx" id="idx" hidden aria-label="Mục lục"></nav>
+<style>
+.edt{position:fixed;left:16px;bottom:16px;z-index:47;display:flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;border:0;background:#1c0b07;color:#fff;font:600 15px "Be Vietnam Pro",sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.3);cursor:pointer}
+.edt[aria-pressed=true]{background:var(--or);color:#1d0d05}
+.ebar{position:fixed;left:16px;bottom:72px;z-index:47;max-width:min(380px,calc(100% - 32px));background:#1c0b07;color:#fbeee6;border-radius:14px;padding:10px 16px;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+body.editing img[data-slot]{outline:3px dashed var(--or);outline-offset:-3px;cursor:pointer}
+body.editing img[data-slot]:hover{outline-style:solid;filter:brightness(.92)}
+.thumbs .add{display:grid;place-items:center;font-size:26px;color:var(--or2);border-style:dashed}
+.dlg{position:fixed;inset:0;z-index:60;display:grid;place-items:center;background:rgba(20,8,4,.55);padding:16px}
+.dlg>div{width:min(440px,100%);max-height:calc(100dvh - 32px);overflow:auto;background:var(--card);color:var(--ink);border-radius:20px;padding:22px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.dlg h3{margin-bottom:4px}.dlg .pv{height:220px;border-radius:14px;background:var(--soft);display:grid;place-items:center;margin:12px 0;padding:10px}
+.dlg .pv{overflow:hidden}.dlg .pv img{max-width:100%;max-height:100%;object-fit:contain}
+.tfc{background:var(--soft);border-radius:14px;padding:12px 14px;margin-bottom:12px}
+.tfc label{margin:0 0 4px;display:flex;justify-content:space-between;font-size:14px}
+.tfc input[type=range]{height:40px}
+.mv{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.mv button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+.mv #dTfReset{width:auto;padding:0 12px;font:600 14px "Be Vietnam Pro",sans-serif;margin-left:auto}
+.tfc .btn{width:100%;margin-top:10px}
+img[data-slot]{transition:transform .15s}
+.dlg .acts{display:grid;gap:8px}.dlg .btn{width:100%}.dlg .st{min-height:20px;font-size:14px;color:var(--or2);margin-top:8px}
+.dlg .lnk{background:none;border:0;color:var(--mute);font:500 14px "Be Vietnam Pro",sans-serif;min-height:40px;cursor:pointer;text-decoration:underline}
+@media(max-width:1060px){.edt{bottom:calc(72px + env(safe-area-inset-bottom))}.ebar{bottom:calc(128px + env(safe-area-inset-bottom))}}
+</style>
+<button class="edt" id="edt" hidden aria-pressed="false">✎ Chỉnh ảnh</button>
+<div class="ebar" id="ebar" hidden>Đang chỉnh ảnh: bấm vào ảnh có viền cam để đổi. Ở mục Sản Phẩm, bấm ＋ để thêm ảnh cho mẫu. Khách không thấy nút này.</div>
+<div class="dlg" id="dlg" hidden role="dialog" aria-modal="true" aria-labelledby="dlgT"><div>
+  <h3 id="dlgT">Đổi ảnh</h3><div id="dlgS" style="color:var(--mute);font-size:14px"></div>
+  <div class="pv"><img id="dlgImg" alt=""></div>
+  <div class="tfc" id="tfc">
+    <label for="dZ"><span>Kích thước</span><output id="dZv">100%</output></label>
+    <input type="range" id="dZ" min="60" max="150" step="5" value="100">
+    <div class="mv" role="group" aria-label="Dịch vị trí ảnh"><button type="button" data-m="0,-3" aria-label="Lên">↑</button><button type="button" data-m="0,3" aria-label="Xuống">↓</button><button type="button" data-m="-3,0" aria-label="Sang trái">←</button><button type="button" data-m="3,0" aria-label="Sang phải">→</button><button type="button" id="dTfReset">Đặt lại cỡ gốc</button></div>
+    <button class="btn" id="dSave" hidden>Lưu kích thước</button>
+  </div>
+  <input type="file" id="dlgFile" accept="image/*" hidden>
+  <div class="acts">
+    <button class="btn" id="dPick">Chọn ảnh mới từ máy</button>
+    <button class="btn o" id="dMain" hidden>Đặt làm ảnh chính của mẫu</button>
+    <button class="btn o" id="dDel" hidden>Bỏ ảnh này khỏi bộ ảnh</button>
+    <button class="lnk" id="dReset" hidden>Về ảnh gốc</button>
+    <button class="lnk" id="dClose">Đóng</button>
+  </div>
+  <div class="st" id="dSt" role="status"></div>
+</div></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const P=[
+ {id:'hn392',line:'HINERGY',name:'HINERGY 20 kWh',code:'HN-51.2V-392AH',sub:'51,2 V · 392 Ah',v:51.2,ah:392,kwh:20,dim:'468 × 280 × 920 mm',kg:'138 kg',wr:'5 năm hoặc 10 năm',
+  imgs:["img/p-hn392-a.webp", "img/u-b6935326.webp"],cv:[0, 0],tf:[null,{"x":0,"y":-15,"z":0.6}],
+  note:'Tủ pin 20 kWh chuẩn IP65, kết nối Wi-Fi và Bluetooth để xem trạng thái pin trên điện thoại.',
+  hi:['Dung lượng thực tế trên 400 Ah, cao hơn mức danh định 392 Ah','BMS cân bằng chủ động 3 A, giữ các cell đều nhau, kéo dài tuổi thọ','Chuẩn IP65 chống bụi, chống nước','Giao tiếp CAN, chạy với hầu hết biến tần thông dụng tại Việt Nam'],
+  spec:[['Mã sản phẩm','HN-51.2V-392AH'],['Điện áp danh định','51,2 V'],['Dải điện áp','44–58,4 V'],['Dung lượng','392 Ah danh định, trên 400 Ah thực tế'],['Năng lượng','20 kWh'],['Dòng sạc / xả','100 A khuyến nghị, 200 A tối đa'],['Tuổi thọ','Trên 8.000 chu kỳ (25 °C, 90% DOD)'],['BMS','Cân bằng chủ động 3 A'],['Giao tiếp','CAN, Bluetooth, Wi-Fi'],['Cấp bảo vệ','IP65'],['Nhiệt độ sạc / xả','0–55 °C / -20–60 °C'],['Kích thước','468 × 280 × 920 mm'],['Khối lượng','138 kg']],
+  inst:['Đặt sàn, có bánh xe di chuyển','Bảo hành 5 năm hoặc 10 năm, điều kiện theo gói báo giá','Cấu hình giao tiếp CAN xác nhận theo model biến tần']},
+ {id:'hn324',line:'HINERGY',name:'HINERGY 16,58 kWh',code:'FF-51.2V-324AH',sub:'51,2 V · 324 Ah',v:51.2,ah:324,kwh:16.58,dim:'395 × 740 × 250 mm',kg:'~123 kg',wr:'5 năm',
+  imgs:["img/u-87b0c6dc.webp", "img/hn324-port.jpg", "img/u-0882e1a0.webp", "img/u-95055e2e.webp"],cv:[0, 1, 0, 0],tf:[{"x":0,"y":-12,"z":0.65},null,{"x":0,"y":-12,"z":0.75},{"x":0,"y":9,"z":0.75}],
+  note:'Tủ đứng có màn hình LCD, ghép song song đến 15 khối, có chứng nhận IEC 62619 và UN38.3.',
+  hi:['Trên 8.000 chu kỳ ở 90% SOH, tuổi thọ thiết kế 15 năm','Ghép song song tối đa 15 khối khi cần mở rộng','Tương thích hầu hết biến tần hybrid cho hệ hòa lưới, dự phòng và độc lập','Đạt IEC 62619, UN38.3, có MSDS'],
+  spec:[['Mã sản phẩm','FF-51.2V-324AH'],['Điện áp danh định','51,2 V'],['Dải điện áp','44–58 V'],['Dung lượng','324 Ah'],['Năng lượng','16,58 kWh'],['Dòng sạc / xả','100 A khuyến nghị, 200 A tối đa'],['Tuổi thọ','≥ 8.000 chu kỳ; thiết kế 15 năm'],['Giao tiếp','RS485 / CAN'],['Màn hình','LCD'],['Cấp bảo vệ','IP20, đặt trong nhà'],['Nhiệt độ sạc / xả','0–55 °C / -20–55 °C'],['Kích thước','395 × 740 × 250 mm'],['Khối lượng','~123 kg'],['Chứng nhận','IEC 62619, UN38.3, MSDS']],
+  inst:['Đặt sàn trong nhà, độ cao lắp đặt dưới 3.000 m','Độ ẩm bảo quản dưới 75%','Bảo hành 5 năm']},
+ {id:'stse20',line:'STSE',name:'STSE 20 kWh',code:'51,2V 400Ah',sub:'51,2 V · 400 Ah',v:51.2,ah:400,kwh:20,dim:'860 × 460 × 270 mm (C×R×S)',kg:'đang cập nhật',wr:'1 năm',
+  imgs:["img/u-7984eefc.webp", "img/u-9d3f6d94.webp", "img/u-925ab9ae.webp"],cv:[0, 0, 0],tf:[{"x":0,"y":-18,"z":0.8},{"x":0,"y":-12,"z":0.7},{"x":0,"y":-12,"z":0.75}],
+  note:'Khối 20 kWh do STS tự sản xuất, dung lượng lớn nhất dòng STSE.',
+  hi:['20 kWh trong một khối, đủ cho nhà chạy điều hòa và nhiều thiết bị buổi tối','STS tự đóng pin nên giá cạnh tranh hơn pin nhập cùng dung lượng','Test từng bộ trước khi giao'],
+  spec:[['Điện áp danh định','51,2 V'],['Dung lượng','400 Ah'],['Năng lượng','20 kWh'],['Cell','LiFePO4'],['Kích thước (C×R×S)','860 × 460 × 270 mm'],['Khối lượng','đang cập nhật'],['BMS','đang cập nhật']],
+  inst:['Bảo hành 1 năm','Hỗ trợ lắp đặt, cấu hình với biến tần tại công trình']},
+ {id:'stse179',line:'STSE',name:'STSE 17,9 kWh',code:'51,2V 350Ah',sub:'51,2 V · 350 Ah',v:51.2,ah:350,kwh:17.9,dim:'860 × 488 × 278 mm',kg:'125 kg',wr:'1 năm',
+  imgs:["img/u-cd766a2e.webp", "img/u-44ce6947.webp", "img/u-f1af0d28.webp", "img/u-14496f91.webp"],cv:[0, 0, 0, 0],tf:[{"x":0,"y":-12,"z":0.7},{"x":0,"y":-12,"z":0.75},{"x":0,"y":-12,"z":0.75},{"x":0,"y":-12,"z":0.7}],
+  note:'Khối 17,9 kWh có màn hình cảm ứng 4,3 inch để xem trạng thái pin ngay trên tủ.',
+  hi:['Màn hình cảm ứng 4,3 inch hiển thị dung lượng, điện áp, dòng sạc xả','BMS TDT 100 A','Test từng bộ trước khi giao'],
+  spec:[['Điện áp danh định','51,2 V'],['Dung lượng','350 Ah'],['Năng lượng','17,9 kWh'],['BMS','TDT 100 A'],['Màn hình','Cảm ứng 4,3 inch'],['Cell','LiFePO4'],['Kích thước','860 × 488 × 278 mm'],['Khối lượng','125 kg']],
+  inst:['Bảo hành 1 năm','Hỗ trợ lắp đặt, cấu hình với biến tần tại công trình']},
+ {id:'stse75',line:'STSE',name:'STSE 7,5 kWh',code:'51,2V 150Ah',sub:'51,2 V · 150 Ah',v:51.2,ah:150,kwh:7.5,dim:'đang cập nhật',kg:'đang cập nhật',wr:'1 năm',
+  imgs:["img/u-bfb54abc.webp", "img/u-8ca34122.webp", "img/u-0eefb66e.webp", "img/u-920ee6a1.webp"],cv:[0, 0, 0, 0],tf:[{"x":0,"y":0,"z":0.85},{"x":0,"y":9,"z":0.7},{"x":0,"y":-12,"z":0.7},{"x":0,"y":-12,"z":0.7}],
+  note:'Khối pin nhỏ gọn cho hệ 48 V, phù hợp hộ dùng điện vừa phải vào buổi tối.',
+  hi:['Gọn, dễ bố trí trong nhà','Dễ ghép thêm khối khi cần mở rộng dung lượng','Test từng bộ trước khi giao'],
+  spec:[['Điện áp danh định','51,2 V'],['Dung lượng','150 Ah'],['Năng lượng','7,5 kWh'],['Cell','LiFePO4'],['Màn hình','Màn hình hiển thị trên mặt tủ'],['Kích thước','đang cập nhật'],['Khối lượng','đang cập nhật']],
+  inst:['Bảo hành 1 năm','Hỗ trợ lắp đặt, cấu hình với biến tần tại công trình']},
+ {id:'stse24',line:'STSE',name:'STSE 8,9 kWh',code:'24V 350Ah',sub:'25,6 V · 350 Ah',v:25.6,ah:350,kwh:8.9,dim:'720 × 350 × 280 mm',kg:'đang cập nhật',wr:'1 năm',
+  imgs:["img/u-7d755507.webp", "img/u-44bff26d.webp"],cv:[0, 0],tf:[{"x":0,"y":-12,"z":0.7},{"x":0,"y":-12,"z":0.75}],
+  note:'Pack pin 24 V cho nhà dùng biến tần 24 V làm nguồn dự phòng khi mất điện.',
+  hi:['Hệ 24 V, hợp với biến tần công suất nhỏ cho hộ gia đình','Mạch BMS có màn hình hiển thị bên trong tủ','Test từng bộ trước khi giao'],
+  spec:[['Điện áp danh định','25,6 V'],['Dung lượng','350 Ah'],['Năng lượng','8,9 kWh'],['Cell','LiFePO4'],['Kích thước','720 × 350 × 280 mm'],['Khối lượng','đang cập nhật']],
+  inst:['Bảo hành 1 năm','Hỗ trợ lắp đặt, cấu hình với biến tần tại công trình']}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const OV={},GL={},TF={},GT={};let EDIT=false;
+const cl=(v,a,b,d)=>{v=Number(v);return Number.isFinite(v)?Math.min(b,Math.max(a,v)):d};
+const cleanTf=t=>t&&typeof t==='object'?{z:cl(t.z,.5,1.6,1),x:cl(t.x,-40,40,0),y:cl(t.y,-40,40,0)}:null;
+const blob=id=>'/_blob/'+encodeURIComponent(id);
+const slotSrc=(k,d)=>OV[k]?blob(OV[k]):d;
+function gal(p){const l=GL[p.id];const d=i=>({src:p.imgs[i],key:'d'+i,cv:!!(p.cv&&p.cv[i])});if(!Array.isArray(l)||!l.length)return p.imgs.map((_,i)=>d(i));const r=l.map(k=>typeof k!=='string'?null:k.startsWith('a:')?{src:blob(k.slice(2)),key:k,cv:false}:/^d\d+$/.test(k)&&p.imgs[+k.slice(1)]?d(+k.slice(1)):null).filter(Boolean);return r.length?r:p.imgs.map((_,i)=>d(i))}
+const fmt=n=>n.toLocaleString('vi-VN',{maximumFractionDigits:2});
+
+/* Chương I */
+const C=[
+ {t:'Nhà hay mất điện',img:'img/u-b6d6c3ee.webp',h:'Cần nguồn dự phòng khi điện lưới chập chờn',li:['Pin nạp từ điện lưới hoặc tấm pin, tự cấp điện khi mất điện','Giữ cho tủ lạnh, đèn, quạt, wifi, camera chạy liên tục','Không cần máy phát, không tiếng ồn, không xăng dầu'],s:['STSE 24V 350Ah · 8,9 kWh','Hoặc STSE 51,2V 150Ah · 7,5 kWh nếu dùng biến tần 48 V'],m:'stse24'},
+ {t:'Đã có điện mặt trời',img:'img/p-hn392-a.webp',h:'Muốn dùng điện mặt trời cả vào buổi tối',li:['Trữ phần điện ban ngày chưa dùng hết để xả vào buổi tối','Giảm số điện mua từ lưới vào giờ cao điểm','Ghép song song thêm khối khi nhà dùng nhiều điện hơn'],s:['HINERGY 16,58–20 kWh hoặc STSE 51,2V 17,9–20 kWh','Nhà ít tải: STSE 51,2V 150Ah · 7,5 kWh'],m:'hn392'},
+ {t:'Đại lý · thợ · nhà thầu',img:'img/stse24-open.jpg',cv:1,h:'Cần nguồn hàng ổn định và hỗ trợ kỹ thuật',li:['Hàng sẵn kho, giao tận công trình, nhiều dung lượng 7–20 kWh','Ghép pin theo cấu hình từng công trình, 24 V hoặc 51,2 V','Hỗ trợ lên cấu hình pin và biến tần, giảm sai sót khi lắp','Chính sách giá đại lý riêng, giấy tờ rõ ràng, xuất VAT'],s:['Có phương án cấu hình trong 1 giờ','Hỗ trợ bảo hành cho đại lý đến 5 năm'],m:''}
+];
+let ci=0;
+const BASE_TF={'hero-2':{z:1.2,x:21,y:-6},'case-0':{z:.9,x:0,y:0}};
+function tfOf(k){if(k.startsWith('g:')){const[,pid,i]=k.split(':');const p=P.find(x=>x.id===pid);const L=p?gal(p):[];const it=L[+i];if(!it)return null;if(GT[pid]&&GT[pid][it.key])return GT[pid][it.key];return it.key[0]==='d'&&p.tf?p.tf[+it.key.slice(1)]||null:null}return TF[k]||(OV[k]?null:BASE_TF[k])||null}
+const tfCss=t=>t?`translate(${t.x}%,${t.y}%) scale(${t.z})`:'';
+function applyTf(){document.querySelectorAll('img[data-slot]').forEach(im=>{im.style.transform=tfCss(tfOf(im.dataset.slot))})}
+function drawCase(){
+  $('#caseTabs').innerHTML=C.map((c,i)=>`<button role="tab" id="ct${i}" aria-selected="${i===ci}">${c.t}</button>`).join('');
+  const c=C[ci];
+  $('#casePanel').innerHTML=`<div class="case" role="tabpanel"><div class="tx"><h3>${c.h}</h3><ul>${c.li.map(l=>`<li>${l}</li>`).join('')}</ul><div class="sug"><small>STS gợi ý</small>${c.s.map(s=>`<b>${s}</b>`).join('')}</div><button class="btn" id="mine">Đây là nhà tôi</button></div><img data-slot="case-${ci}" src="${esc(slotSrc('case-'+ci,c.img))}" alt=""${c.cv&&!OV['case-'+ci]?' class="cv"':''}></div>`;
+  applyTf();
+}
+$('#caseTabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ci=+b.id.slice(2);drawCase()});
+$('#casePanel').addEventListener('click',e=>{if(!e.target.closest('#mine'))return;const c=C[ci];if(c.m){showModel(c.m);setKept(c.m)}setWho(ci===2?'Đại lý / thợ / nhà thầu':'Hộ gia đình');$('#lien-he').scrollIntoView()});
+drawCase();
+
+/* Chương III */
+const D=[['Đèn LED, quạt, TV, wifi','Khoảng 400 W',400,1,5],['Tủ lạnh','Khoảng 100 W chạy trung bình',100,1,12],['Điều hòa 1 HP (9.000 BTU)','Khoảng 800 W',800,1,6],['Điều hòa 1,5 HP (12.000 BTU)','Khoảng 1.200 W',1200,0,6],['Máy bơm nước','Khoảng 750 W',750,0,1],['Bình nóng lạnh','Khoảng 2.500 W',2500,0,0.5],['Nồi cơm, ấm siêu tốc','Khoảng 1.000 W',1000,0,0.5]];
+const st=D.map(d=>({q:d[3],h:d[4]}));
+let mode='dev';
+$('#devBox').innerHTML=D.map((d,i)=>`<div class="dev"><div><b>${d[0]}</b><small>${d[1]}</small></div><div class="step"><button type="button" data-i="${i}" data-d="-1" aria-label="Bớt ${d[0]}">−</button><output id="q${i}">${d[3]}</output><button type="button" data-i="${i}" data-d="1" aria-label="Thêm ${d[0]}">+</button></div><div class="hr"><input type="number" min="0" max="24" step="0.5" id="h${i}" value="${d[4]}" aria-label="Số giờ dùng ${d[0]}">giờ</div></div>`).join('');
+$('#devBox').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;const i=+b.dataset.i;st[i].q=Math.max(0,Math.min(9,st[i].q+ +b.dataset.d));$('#q'+i).textContent=st[i].q;calc()});
+$('#devBox').addEventListener('input',e=>{if(e.target.id[0]==='h'){st[+e.target.id.slice(1)].h=Math.max(0,+e.target.value||0);calc()}});
+function setMode(m){mode=m;$('#mDev').setAttribute('aria-pressed',m==='dev');$('#mBill').setAttribute('aria-pressed',m==='bill');$('#devBox').hidden=m!=='dev';$('#billBox').hidden=m!=='bill';calc()}
+$('#mDev').onclick=()=>setMode('dev');$('#mBill').onclick=()=>setMode('bill');
+$('#kwhM').oninput=calc;$('#pct').oninput=()=>{$('#pctV').textContent=$('#pct').value+'%';calc()};
+let best=null;
+function calc(){
+  const need=mode==='dev'?D.reduce((s,d,i)=>s+d[2]*st[i].q*st[i].h,0)/1000:(Math.max(0,+$('#kwhM').value||0)/30)*(+$('#pct').value/100);
+  const nom=need/0.9;
+  $('#needV').textContent=fmt(need);$('#nomV').textContent=fmt(nom);
+  if(nom<=0){$('#rec').innerHTML='<p class="note">Thêm thiết bị để xem gợi ý.</p>';best=null;return}
+  const r=P.map(p=>{const n=Math.max(1,Math.ceil(nom/p.kwh));return{p,n,tot:n*p.kwh,ex:n*p.kwh-nom}}).sort((a,b)=>a.n-b.n||a.ex-b.ex).slice(0,3);
+  best=r[0];
+  $('#rec').innerHTML=r.map((x,i)=>`<div class="rc${i?'':' top'}"><img src="${esc(gal(x.p)[0].src)}" alt=""><div><b>${x.n>1?x.n+' × ':''}${esc(x.p.name)}</b><small>${esc(x.p.sub)} · tổng ${fmt(x.tot)} kWh · ${i?'phương án khác':'phù hợp nhất'}</small><div class="bar"><i style="width:${Math.min(100,nom/x.tot*100)}%"></i></div></div></div>`).join('');
+}
+$('#recCta').addEventListener('click',()=>{if(!best)return;setKept(best.p.id);$('#fnote').value=`Cần trữ khoảng ${fmt(+$('#needV').textContent.replace(/\./g,'').replace(',','.'))} kWh mỗi đêm. Gợi ý: ${best.n>1?best.n+' × ':''}${best.p.name}.`});
+
+/* Chương IV */
+const B=[['HINERGY','Pin nhập khẩu, bảo hành 5 năm','H'],['STSE','STS tự sản xuất, giá cạnh tranh','']];
+let bi=0,mi=0,ti=0,gi=0;
+$('#bTabs').innerHTML=B.map((b,i)=>`<button role="tab" id="bt${i}" data-b="${b[0]}"><span class="mk">${b[2]}</span><span><b>${b[0]}</b><small>${b[1]}</small></span><span class="cnt">${P.filter(p=>p.line===b[0]).length} mẫu</span></button>`).join('');
+const list=()=>P.filter(p=>p.line===B[bi][0]);
+function drawModels(){
+  B.forEach((b,i)=>$('#bt'+i).setAttribute('aria-selected',i===bi));
+  $('#mTabs').innerHTML=list().map((p,i)=>`<button role="tab" id="mt${i}" aria-selected="${i===mi}">${esc(p.name)}<small>${esc(p.sub)}</small></button>`).join('');
+}
+function drawModel(){
+  drawModels();
+  const p=list()[mi];
+  const L=gal(p);if(gi>=L.length)gi=0;
+  const g=L.map((x,i)=>`<div><img data-slot="g:${p.id}:${i}" src="${esc(x.src)}" alt="${esc(p.name)}"${x.cv?' class="cv"':''}></div>`).join('');
+  const multi=L.length>1;
+  const T=[['Tổng quan',`<p>${esc(p.note)}</p><ul>${p.hi.map(h=>`<li>${esc(h)}</li>`).join('')}</ul>`],['Thông số',`<table class="spec">${p.spec.map(s=>`<tr><td>${s[0]}</td><td class="${s[1]==='đang cập nhật'?'pending':''}">${s[1]}</td></tr>`).join('')}</table>`],['Lắp đặt & bảo hành',`<ul>${p.inst.map(h=>`<li>${esc(h)}</li>`).join('')}</ul>`]];
+  $('#mPanel').innerHTML=`<div class="prod" role="tabpanel"><div><div class="stage"><div class="gal" id="gal">${g}</div>${multi?'<button class="arr l" id="gp" aria-label="Ảnh trước">‹</button><button class="arr r" id="gn" aria-label="Ảnh sau">›</button>':''}</div>${multi||EDIT?`<div class="thumbs">${L.map((x,i)=>`<button data-g="${i}" aria-current="${i===0}" aria-label="Ảnh ${i+1}"><img src="${esc(x.src)}" alt=""></button>`).join('')}${EDIT?'<button class="add" id="addImg" aria-label="Thêm ảnh cho mẫu này">＋</button>':''}</div>`:''}</div>
+  <div><span class="line ${p.line==='STSE'?'l-stse':'l-hn'}">${p.line==='STSE'?'STSE · STS tự sản xuất':'HINERGY · nhập khẩu'}</span><h3>${esc(p.name)}</h3><div style="color:var(--mute)">${esc(p.code)}</div>
+  <div class="kf"><div><b>${fmt(p.v)} V</b><span>Điện áp</span></div><div><b>${p.ah} Ah</b><span>Dung lượng</span></div><div><b>${fmt(p.kwh)} kWh</b><span>Năng lượng</span></div></div>
+  <div class="itabs" role="tablist">${T.map((t,i)=>`<button role="tab" data-t="${i}" aria-selected="${i===ti}">${t[0]}</button>`).join('')}</div>
+  ${T.map((t,i)=>`<div class="ipanel" data-p="${i}"${i===ti?'':' hidden'}>${t[1]}</div>`).join('')}
+  <div class="price"><div><small style="color:var(--mute)">Giá · bảo hành ${esc(p.wr)}</small><br><b>Liên hệ báo giá</b></div><div class="acts"><button class="btn o" id="pick">Chọn mẫu này</button><a class="btn" href="tel:0914382112">Gọi 091 438 21 12</a></div></div></div></div>`;
+  applyTf();
+}
+function go(i){const g=$('#gal');if(!g)return;const n=g.children.length;gi=(i+n)%n;g.scrollTo({left:gi*g.clientWidth});document.querySelectorAll('.thumbs button').forEach((b,k)=>b.setAttribute('aria-current',k===gi))}
+$('#bTabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;bi=+b.id.slice(2);mi=0;gi=0;drawModel()});
+$('#mTabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mi=+b.id.slice(2);gi=0;drawModel()});
+$('#mPanel').addEventListener('click',e=>{
+  const t=e.target.closest('[data-t]');if(t){ti=+t.dataset.t;document.querySelectorAll('.itabs button').forEach(b=>b.setAttribute('aria-selected',b===t));document.querySelectorAll('.ipanel').forEach(p=>p.hidden=+p.dataset.p!==ti);return}
+  const th=e.target.closest('[data-g]');if(th){go(+th.dataset.g);return}
+  if(e.target.id==='gn')go(gi+1);if(e.target.id==='gp')go(gi-1);
+  if(e.target.id==='pick'){setKept(list()[mi].id);$('#lien-he').scrollIntoView()}
+});
+$('#mPanel').addEventListener('scroll',e=>{const g=e.target;if(g.id!=='gal')return;const k=Math.round(g.scrollLeft/g.clientWidth);if(k!==gi){gi=k;document.querySelectorAll('.thumbs button').forEach((b,j)=>b.setAttribute('aria-current',j===gi))}},true);
+document.addEventListener('keydown',e=>{if(!$('#gal')||!['ArrowLeft','ArrowRight'].includes(e.key)||!e.target.closest||!e.target.closest('#thong-so'))return;go(gi+(e.key==='ArrowRight'?1:-1))});
+function showModel(id){const p=P.find(x=>x.id===id);if(!p)return;bi=B.findIndex(b=>b[0]===p.line);mi=list().indexOf(p);gi=0;drawModel()}
+drawModel();
+const cols=[['Mẫu',p=>p.name],['Hãng',p=>p.line],['Điện áp',p=>fmt(p.v)+' V'],['Dung lượng',p=>p.ah+' Ah'],['Năng lượng',p=>fmt(p.kwh)+' kWh'],['Kích thước',p=>p.dim],['Khối lượng',p=>p.kg],['Bảo hành',p=>p.wr],['Giá',()=>'Liên hệ']];
+$('#cmp').innerHTML=`<tr>${cols.map(c=>`<th>${c[0]}</th>`).join('')}</tr>`+P.map(p=>`<tr>${cols.map(c=>{const v=c[1](p);return`<td class="${v==='đang cập nhật'?'pending':''}">${esc(v)}</td>`}).join('')}</tr>`).join('');
+
+/* Chương V */
+const S=[['Tư vấn','Nghe nhu cầu, xem hóa đơn và thiết bị'],['Cấu hình','Chọn pin, biến tần, cách ghép trong 1 giờ'],['Cung cấp','Hàng sẵn kho, giao tận công trình'],['Hồ sơ','CO/CQ, hóa đơn VAT đầy đủ'],['Triển khai','Hỗ trợ lắp đặt, đấu nối, cài đặt'],['Bảo hành','Tận nơi hoặc hỗ trợ online']];
+$('#steps').innerHTML=S.map((s,i)=>`<div><b>${i+1}</b><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+
+/* Form */
+const W=['Hộ gia đình','Đại lý / thợ / nhà thầu','Doanh nghiệp, nhà xưởng'];
+$('#who').innerHTML=W.map((w,i)=>`<label><input type="radio" name="who" value="${w}"${i?'':' checked'}>${w}</label>`).join('');
+function setWho(w){const r=[...document.querySelectorAll('input[name=who]')].find(x=>x.value===w);if(r)r.checked=true}
+$('#fm').innerHTML='<option value="">Chưa chọn, cần tư vấn</option>'+P.map(p=>`<option value="${p.id}">${esc(p.name)} (${esc(p.sub)})</option>`).join('');
+/* Địa chỉ Web app của Google Apps Script (Sheet "STSE - Khách đăng ký landing page"). Để trống = bản xem trước. */
+const SHEET_URL='';
+if(SHEET_URL)$('#fPrev').hidden=true;
+$('#f').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const n=$('#fn').value.trim(),ph=$('#fp').value.replace(/[\s.\-]/g,''),a=$('#fa').value.trim();
+  $('#eN').textContent=n?'':'Vui lòng nhập họ tên';
+  $('#eP').textContent=/^0\d{9}$/.test(ph)?'':'Số điện thoại gồm 10 số, bắt đầu bằng 0';
+  $('#eA').textContent=a?'':'Vui lòng nhập tỉnh / thành phố';
+  $('#fErr').textContent='';
+  if(!n||!/^0\d{9}$/.test(ph)||!a)return;
+  const who=(document.querySelector('input[name=who]:checked')||{}).value||'';
+  const m=P.find(x=>x.id===$('#fm').value);
+  let sent=false;
+  if(SHEET_URL){
+    const btn=$('#f button[type=submit]');btn.disabled=true;btn.textContent='Đang gửi…';
+    try{
+      await fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams({name:n,phone:ph,province:a,who,model:m?m.name+' ('+m.sub+')':'',note:$('#fnote').value.trim(),source:'Landing page STSE',website:$('#fhp').value})});
+      sent=true;
+    }catch(err){
+      btn.disabled=false;btn.textContent='Nhận báo giá';
+      $('#fErr').textContent='Chưa gửi được, bạn kiểm tra mạng rồi thử lại, hoặc gọi ngay 091 438 21 12.';return;
+    }
+  }
+  const box=$('#fBody');box.innerHTML='';const d=document.createElement('div');d.className='ok';
+  const h=document.createElement('h3');h.textContent='Cảm ơn '+n+'!';
+  const p=document.createElement('p');p.textContent='STS sẽ gọi lại số '+ph+' trong giờ làm việc. Cần gấp, bạn gọi hotline 091 438 21 12.';
+  d.append(h,p);
+  if(!sent){const s2=document.createElement('p');s2.className='note';s2.textContent='Bản xem trước: thông tin chưa được gửi đi.';d.append(s2)}
+  box.append(d);
+});
+
+/* Kept model */
+function setKept(id){$('#fm').value=id||'';const p=P.find(x=>x.id===id);$('#kept').hidden=!p;if(p){$('#keptImg').src=gal(p)[0].src;$('#keptName').textContent=p.name;$('#keptSub').textContent=p.sub+' · '+p.line}}
+$('#fm').addEventListener('change',e=>setKept(e.target.value));
+$('#keptX').addEventListener('click',()=>setKept(''));
+
+/* Header, progress, mobile bar */
+const nav=$('#nav'),prog=$('#prog'),folio=$('#folio'),idx=$('#idx'),curBtn=$('#curBtn');
+const SEC=[['thau-hieu','I','Thấu hiểu'],['an-toan','II','An toàn'],['chon-pin','III','Chọn pin'],['thong-so','IV','Sản Phẩm'],['dong-hanh','V','Đồng hành'],['lien-he','✆','Liên hệ']];
+idx.innerHTML=SEC.map(x=>`<a href="#${x[0]}" data-s="${x[0]}"><small>${x[1]}</small>${x[2]}</a>`).join('');
+let lastY=scrollY,ticking=false;
+function onScroll(){
+  const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+  nav.classList.toggle('solid',y>40);
+  nav.classList.toggle('hide',y>lastY&&y>500&&idx.hidden);
+  prog.style.width=(h>0?y/h*100:0)+'%';
+  folio.classList.toggle('cover',y<innerHeight*.6);
+  lastY=y;ticking=false;
+}
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+function setCur(id){
+  document.querySelectorAll('.links a,.idx a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+id));
+  const x=SEC.find(z=>z[0]===id);if(x){$('#curNo').textContent=x[1];$('#curName').textContent=x[2]}
+}
+function closeIdx(){idx.hidden=true;curBtn.setAttribute('aria-expanded','false')}
+curBtn.addEventListener('click',()=>{idx.hidden=!idx.hidden;curBtn.setAttribute('aria-expanded',String(!idx.hidden))});
+idx.addEventListener('click',e=>{if(e.target.closest('a'))closeIdx()});
+document.addEventListener('click',e=>{if(!idx.hidden&&!e.target.closest('#idx,#curBtn'))closeIdx()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeIdx()});
+if('IntersectionObserver' in window){
+  const spy=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)setCur(en.target.id)}),{rootMargin:'-45% 0px -50% 0px'});
+  SEC.forEach(x=>{const el=document.getElementById(x[0]);if(el)spy.observe(el)});
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce){
+    document.documentElement.classList.add('js');
+    const rv=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');rv.unobserve(en.target)}}),{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.rv').forEach(el=>rv.observe(el));
+    const cnt=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;cnt.unobserve(en.target);const el=en.target,n=+el.dataset.n,suf=el.dataset.s,t0=performance.now();
+      const step=t=>{const k=Math.min(1,(t-t0)/1200),v=Math.round(n*(1-(1-k)**3));el.textContent=v.toLocaleString('vi-VN')+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
+    document.querySelectorAll('[data-n]').forEach(el=>cnt.observe(el));
+  }
+}
+
+/* Image editor (editors only; data shared through db + assets) */
+let DB=null,AS=null,cur=null;
+function rerender(){
+  document.querySelectorAll('img[data-def]').forEach(im=>{const v=slotSrc(im.dataset.slot,im.dataset.def);if(im.getAttribute('src')!==v)im.src=v});applyTf();
+  drawCase();drawModel();calc();if($('#fm').value)setKept($('#fm').value);
+}
+function readSlot(k){
+  if(k.startsWith('g:')){const[,pid,i]=k.split(':');const p=P.find(x=>x.id===pid);const L=gal(p);return{kind:'g',p,i:+i,L,src:L[+i]?L[+i].src:'',custom:!!(GL[pid]||GT[pid])}}
+  const im=document.querySelector(`img[data-slot="${k}"]`);
+  return{kind:'s',k,src:im?im.getAttribute('src'):'',custom:!!(OV[k]||TF[k])};
+}
+function openDlg(k){
+  cur=k;const r=readSlot(k);
+  $('#dlgT').textContent=k==='add'?'Thêm ảnh':'Đổi ảnh';
+  $('#dlgS').textContent=k==='add'?'Thêm ảnh vào bộ ảnh của '+list()[mi].name:r.kind==='g'?r.p.name+' · ảnh '+(r.i+1)+'/'+r.L.length:k.startsWith('hero')?'Ảnh đầu trang':'Ảnh tình huống ở Chương I';
+  $('#dlgImg').src=k==='add'?'':r.src;$('#dlgImg').hidden=k==='add';
+  $('#dMain').hidden=!(r.kind==='g'&&r.i>0);$('#dDel').hidden=!(r.kind==='g'&&r.L.length>1);
+  $('#dReset').hidden=k==='add'||!r.custom;$('#dReset').textContent=r.kind==='g'?'Về bộ ảnh gốc của mẫu này':'Về ảnh gốc';
+  draft=Object.assign({z:1,x:0,y:0},k==='add'?null:tfOf(k));$('#tfc').hidden=k==='add';$('#dSave').hidden=true;showDraft(false);
+  $('#dSt').textContent='';$('#dlg').hidden=false;$('#dPick').focus();
+}
+function closeDlg(){$('#dlg').hidden=true;cur=null;rerender()}
+let draft={z:1,x:0,y:0};
+function showDraft(dirty){$('#dZ').value=Math.round(draft.z*100);$('#dZv').textContent=Math.round(draft.z*100)+'%';const t=tfCss(draft);$('#dlgImg').style.transform=t;document.querySelectorAll(`img[data-slot="${cur}"]`).forEach(im=>im.style.transform=t);if(dirty)$('#dSave').hidden=false}
+async function shrink(f){
+  if(!/^image\/(png|jpe?g|webp)$/.test(f.type))return f;
+  try{const bm=await createImageBitmap(f);const k=Math.min(1,1600/Math.max(bm.width,bm.height));
+    const c=document.createElement('canvas');c.width=Math.round(bm.width*k);c.height=Math.round(bm.height*k);c.getContext('2d').drawImage(bm,0,0,c.width,c.height);
+    const b=await new Promise(r=>c.toBlob(r,'image/webp',.88));return b&&b.size<f.size?b:f}catch(e){return f}
+}
+async function saveGallery(p,keys,tf){const o={},src=tf||GT[p.id]||{};keys.forEach(k=>{if(src[k])o[k]=src[k]});await DB.doc('gallery2/'+p.id).set({list:keys,tf:o,at:Date.now()})}
+const dlgOpen=()=>!$('#dlg').hidden;
+async function act(fn,msg){const st=$('#dSt');st.textContent=msg;document.querySelectorAll('#dlg button').forEach(b=>b.disabled=true);
+  try{await fn();closeDlg()}catch(e){st.textContent='Không lưu được: '+((e&&e.message)||'lỗi không rõ')+'. Bạn thử lại nhé.'}
+  finally{document.querySelectorAll('#dlg button').forEach(b=>b.disabled=false)}}
+$('#dPick').onclick=()=>$('#dlgFile').click();
+$('#dlgFile').onchange=e=>{const f=e.target.files[0];e.target.value='';if(!f||!cur)return;const k=cur;
+  act(async()=>{const up=await AS.upload(await shrink(f));
+    if(k==='add'){const p=list()[mi];const keys=gal(p).map(x=>x.key);keys.push('a:'+up.id);await saveGallery(p,keys);gi=keys.length-1}
+    else{const r=readSlot(k);if(r.kind==='g'){const keys=r.L.map(x=>x.key);keys[r.i]='a:'+up.id;await saveGallery(r.p,keys)}else await DB.doc('slots2/'+k).set({id:up.id,at:Date.now()})}
+  },'Đang tải ảnh lên…')};
+$('#dMain').onclick=()=>{const r=readSlot(cur);const keys=r.L.map(x=>x.key);keys.unshift(keys.splice(r.i,1)[0]);gi=0;act(()=>saveGallery(r.p,keys),'Đang lưu…')};
+$('#dDel').onclick=()=>{const r=readSlot(cur);const keys=r.L.map(x=>x.key);keys.splice(r.i,1);gi=0;act(()=>saveGallery(r.p,keys),'Đang lưu…')};
+$('#dReset').onclick=()=>{const r=readSlot(cur);gi=0;act(()=>r.kind==='g'?DB.doc('gallery2/'+r.p.id).delete():DB.doc('slots2/'+r.k).delete(),'Đang khôi phục…')};
+
+$('#dZ').addEventListener('input',e=>{draft.z=cl(e.target.value/100,.5,1.6,1);showDraft(true)});
+document.querySelector('.mv').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;const[dx,dy]=b.dataset.m.split(',').map(Number);draft.x=cl(draft.x+dx,-40,40,0);draft.y=cl(draft.y+dy,-40,40,0);showDraft(true)});
+$('#dTfReset').onclick=()=>{draft={z:1,x:0,y:0};showDraft(true)};
+$('#dSave').onclick=()=>{const k=cur,t=Object.assign({},draft),plain=t.z===1&&t.x===0&&t.y===0;
+  act(async()=>{const r=readSlot(k);
+    if(r.kind==='g'){const keys=r.L.map(x=>x.key),tf=Object.assign({},GT[r.p.id]||{});tf[keys[r.i]]=t;await saveGallery(r.p,keys,tf)}
+    else{const body={at:Date.now()};if(OV[k])body.id=OV[k];body.tf=t;await DB.doc('slots2/'+k).set(body)}
+  },'Đang lưu kích thước…')};
+$('#dClose').onclick=closeDlg;
+$('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')closeDlg()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#dlg').hidden)closeDlg()});
+document.addEventListener('click',e=>{if(!EDIT)return;
+  if(e.target.closest('#addImg')){e.preventDefault();e.stopPropagation();openDlg('add');return}
+  const im=e.target.closest('img[data-slot]');if(!im)return;e.preventDefault();e.stopPropagation();openDlg(im.dataset.slot)},true);
+$('#edt').onclick=()=>{EDIT=!EDIT;$('#edt').setAttribute('aria-pressed',EDIT);$('#edt').textContent=EDIT?'✓ Xong chỉnh ảnh':'✎ Chỉnh ảnh';$('#ebar').hidden=!EDIT;document.body.classList.toggle('editing',EDIT);drawModel()};
+(async()=>{
+  if(!window.claude||!claude.use)return;
+  try{
+    DB=await claude.use('db');if(!DB)return;
+    const onErr=()=>{};
+    DB.collection('slots2').onSnapshot(sn=>{for(const k in OV)delete OV[k];for(const k in TF)delete TF[k];sn.docs.forEach(d=>{const v=d.exists&&d.data();if(!v)return;if(typeof v.id==='string')OV[d.id]=v.id;if(v.tf)TF[d.id]=cleanTf(v.tf)});if(!dlgOpen())rerender()},onErr);
+    DB.collection('gallery2').onSnapshot(sn=>{for(const k in GL)delete GL[k];for(const k in GT)delete GT[k];sn.docs.forEach(d=>{const v=d.exists&&d.data();if(!v)return;if(Array.isArray(v.list))GL[d.id]=v.list.slice();if(v.tf&&typeof v.tf==='object'){const o={};for(const k in v.tf){const t=cleanTf(v.tf[k]);if(t)o[k]=t}GT[d.id]=o}});if(!dlgOpen())rerender()},onErr);
+    const u=await claude.use('user');const can=u?await u.canEdit():false;if(!can)return;
+    AS=await claude.use('assets');if(AS)$('#edt').hidden=false;
+  }catch(e){}
+})();
+calc();
+}
+</script>
+</body>
+</html>
