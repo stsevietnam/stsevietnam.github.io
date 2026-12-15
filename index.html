@@ -511,7 +511,7 @@ $('#who').innerHTML=W.map((w,i)=>`<label><input type="radio" name="who" value="$
 function setWho(w){const r=[...document.querySelectorAll('input[name=who]')].find(x=>x.value===w);if(r)r.checked=true}
 $('#fm').innerHTML='<option value="">Chưa chọn, cần tư vấn</option>'+P.map(p=>`<option value="${p.id}">${esc(p.name)} (${esc(p.sub)})</option>`).join('');
 /* Địa chỉ Web app của Google Apps Script (Sheet "STSE - Khách đăng ký landing page"). Để trống = bản xem trước. */
-const SHEET_URL='';
+const SHEET_URL='https://script.google.com/macros/s/AKfycbx2eS8A0c-ePOP71DMD3-dQX04r-7XjJpscvizo61AthgrXmq5zTMvUlut7OfhFOMeu/exec';
 if(SHEET_URL)$('#fPrev').hidden=true;
 $('#f').addEventListener('submit',async e=>{
   e.preventDefault();
